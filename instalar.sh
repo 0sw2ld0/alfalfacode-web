@@ -4,7 +4,7 @@
 #   curl -fsSL https://alfalfacode.cuycoders.dev/instalar.sh | sh
 #
 # Qué hace:
-#   1. Lee version.json de la última release de github.com/0sw2ld0/AlfalfaCode (en un Mac
+#   1. Lee version.json de la última release de github.com/yuntakit/AlfalfaCode (en un Mac
 #      con Intel, version-intel.json, que apunta al DMG de Intel).
 #   2. Baja el DMG de esa release y comprueba su huella SHA-256 con la de version.json.
 #   3. Lo monta (sólo lectura) y comprueba la app de dentro: firma Developer ID intacta
@@ -36,7 +36,7 @@
 
 main() {
   set -eu
-  REPO="0sw2ld0/AlfalfaCode"
+  REPO="yuntakit/AlfalfaCode"
   EQUIPO="FZ8TW9AWLE"
   IDENTIFICADOR="com.cuycoders.alfalfacode"
   PREFIJO="${ALFALFA_PREFIJO:-$HOME/.local}"
@@ -285,7 +285,7 @@ ayuda() {
 Instala la CLI de AlfalfaCode (alfalfa) en este Mac, sin sudo:
   curl -fsSL https://alfalfacode.cuycoders.dev/instalar.sh | sh
 
-Baja el DMG de la última release de github.com/0sw2ld0/AlfalfaCode, comprueba su huella
+Baja el DMG de la última release de github.com/yuntakit/AlfalfaCode, comprueba su huella
 SHA-256 y la firma de la app (equipo FZ8TW9AWLE, notarizada) y copia su motor a
 ~/.local/share/alfalfa, con la orden en ~/.local/bin/alfalfa.
 

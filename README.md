@@ -6,7 +6,7 @@ Web estática de AlfalfaCode, publicada con GitHub Pages en https://alfalfacode.
 - `/cloud/`: Alfalfa Cloud y sus códigos de cortesía.
 - `/privacidad/`: aviso de privacidad y condiciones de Alfalfa Cloud.
 - `/instalar.sh`: el instalador de la CLI (`curl -fsSL https://alfalfacode.cuycoders.dev/instalar.sh | sh`).
-  Es una copia de `alfalfa/instalar.sh` de [AlfalfaCode](https://github.com/0sw2ld0/AlfalfaCode): no se edita aquí,
+  Es una copia de `alfalfa/instalar.sh` de [AlfalfaCode](https://github.com/yuntakit/AlfalfaCode): no se edita aquí,
   se vuelve a copiar cuando cambia allí.
 
 Antes vivía en `cuycoders.dev/alfalfa/`; esas direcciones redirigen aquí.
